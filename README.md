@@ -103,7 +103,7 @@ Buka folder hasil clone di Android Studio, tunggu sinkronisasi Gradle selesai, l
 
 ## Lisensi
 
-Belum ditentukan. Tambahkan berkas `LICENSE` sebelum repositori dibuka untuk umum.
+Dirilis di bawah Lisensi MIT. Hak cipta (c) 2026 Syaepuddin.
 
 ## Penulis
 
