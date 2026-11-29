@@ -1,0 +1,19 @@
+<resources>
+    <style name="Base.Theme.FrameJS" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/glass_accent</item>
+        <item name="colorOnPrimary">@color/glass_on_accent</item>
+        <item name="colorPrimaryContainer">@color/glass_surface_accent</item>
+        <item name="colorOnPrimaryContainer">@color/glass_text_primary</item>
+        <item name="colorSurface">@color/glass_surface</item>
+        <item name="colorOnSurface">@color/glass_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/glass_text_secondary</item>
+        <item name="colorOutline">@color/glass_stroke_subtle</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/glass_bg_start</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.FrameJS.BottomSheetDialog</item>
+    </style>
+
+    <style name="Theme.FrameJS" parent="Base.Theme.FrameJS" />
+</resources>

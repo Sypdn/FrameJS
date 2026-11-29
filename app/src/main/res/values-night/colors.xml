@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Liquid Glass Dark Mode Palette (WCAG AA+ contrast) -->
+    <color name="glass_bg_start">#070B16</color>
+    <color name="glass_bg_center">#0E172B</color>
+    <color name="glass_bg_end">#091020</color>
+    <color name="glass_mesh_glow">#384F46E5</color>
+    <color name="glass_mesh_glow_secondary">#260EA5E9</color>
+
+    <!-- Translucent Glass Surfaces (70-85% alpha) -->
+    <color name="glass_surface">#B8141E33</color>
+    <color name="glass_surface_strong">#D418243D</color>
+    <color name="glass_surface_subtle">#8C1C2942</color>
+    <color name="glass_surface_accent">#BF232957</color>
+    <color name="glass_surface_pressed">#D91F2D4A</color>
+
+    <!-- Specular Highlight & Rim Borders -->
+    <color name="glass_specular_top">#40FFFFFF</color>
+    <color name="glass_specular_mid">#0DFFFFFF</color>
+    <color name="glass_stroke">#47FFFFFF</color>
+    <color name="glass_stroke_subtle">#2EFFFFFF</color>
+    <color name="glass_divider">#24FFFFFF</color>
+
+    <!-- Typography (WCAG AA Contrast over Dark Glass) -->
+    <color name="glass_text_primary">#F8FAFC</color>
+    <color name="glass_text_secondary">#CBD5E1</color>
+    <color name="glass_text_tertiary">#94A3B8</color>
+
+    <!-- Accent & Semantic Colors -->
+    <color name="glass_accent">#6366F1</color>
+    <color name="glass_accent_end">#4F46E5</color>
+    <color name="glass_on_accent">#FFFFFF</color>
+    <color name="glass_accent_soft">#336366F1</color>
+    <color name="glass_danger">#F87171</color>
+    <color name="glass_danger_soft">#26EF4444</color>
+    <color name="glass_success">#34D399</color>
+
+    <!-- High-Contrast Code Editor Surface -->
+    <color name="glass_code_surface">#CC070B14</color>
+</resources>

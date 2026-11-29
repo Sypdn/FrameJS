@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/screen_padding_horizontal"
+    android:paddingTop="@dimen/space_8">
+
+    <!-- Floating Glass Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_glass_card"
+        android:elevation="@dimen/glass_elevation"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/space_16"
+        android:paddingVertical="@dimen/space_12">
+
+        <TextView
+            style="@style/TextAppearance.FrameJS.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/results_title" />
+
+        <TextView
+            style="@style/TextAppearance.FrameJS.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/results_subtitle" />
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_results"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingTop="@dimen/card_spacing"
+            android:paddingBottom="@dimen/bottom_nav_clearance" />
+
+        <!-- Minimal Glass Empty State -->
+        <LinearLayout
+            android:id="@+id/layout_empty_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="@dimen/space_32"
+            android:background="@drawable/bg_glass_card"
+            android:elevation="@dimen/glass_elevation"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/space_24"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginBottom="@dimen/space_12"
+                android:contentDescription="@string/results_empty_title"
+                android:src="@drawable/ic_results"
+                app:tint="@color/glass_text_tertiary" />
+
+            <TextView
+                style="@style/TextAppearance.FrameJS.Subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_8"
+                android:text="@string/results_empty_title" />
+
+            <TextView
+                style="@style/TextAppearance.FrameJS.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/space_20"
+                android:gravity="center"
+                android:text="@string/results_empty_desc" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_go_to_editor"
+                style="@style/Widget.FrameJS.GlassButton.Primary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/space_20"
+                android:text="@string/btn_create_video"
+                app:icon="@drawable/ic_editor"
+                app:iconPadding="8dp"
+                app:iconSize="18dp" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</LinearLayout>

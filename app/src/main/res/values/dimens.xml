@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 4/8dp Spatial Grid -->
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+
+    <!-- Screen & Component Spacing -->
+    <dimen name="screen_padding_horizontal">16dp</dimen>
+    <dimen name="card_spacing">12dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="bottom_nav_clearance">100dp</dimen>
+
+    <!-- Liquid Glass Corner Radii (20-28dp) -->
+    <dimen name="glass_radius_card">24dp</dimen>
+    <dimen name="glass_radius_code">20dp</dimen>
+    <dimen name="glass_radius_nav">28dp</dimen>
+    <dimen name="glass_radius_button">16dp</dimen>
+    <dimen name="glass_radius_input">16dp</dimen>
+    <dimen name="glass_radius_chip">20dp</dimen>
+    <dimen name="glass_radius_sheet">28dp</dimen>
+
+    <!-- Borders & Soft Shadows -->
+    <dimen name="glass_stroke_width">1dp</dimen>
+    <dimen name="glass_elevation">4dp</dimen>
+    <dimen name="glass_elevation_nav">8dp</dimen>
+
+    <!-- Accessibility Minimum Tap Target -->
+    <dimen name="min_tap_target">48dp</dimen>
+
+    <!-- Typography Scale (3 dominant sizes + caption) -->
+    <dimen name="text_title">20sp</dimen>
+    <dimen name="text_subtitle">15sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+</resources>

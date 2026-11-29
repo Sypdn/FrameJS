@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Liquid Glass Light Mode Palette (WCAG AA+ contrast) -->
+    <color name="glass_bg_start">#EDF2FA</color>
+    <color name="glass_bg_center">#E2E9F6</color>
+    <color name="glass_bg_end">#F4F7FC</color>
+    <color name="glass_mesh_glow">#4D93C5FD</color>
+    <color name="glass_mesh_glow_secondary">#33A5B4FC</color>
+
+    <!-- Translucent Glass Surfaces (70-85% alpha) -->
+    <color name="glass_surface">#BFEFF4FC</color>
+    <color name="glass_surface_strong">#D9F8FAFE</color>
+    <color name="glass_surface_subtle">#A6FFFFFF</color>
+    <color name="glass_surface_accent">#CCE4E9FD</color>
+    <color name="glass_surface_pressed">#D9E2E8F5</color>
+
+    <!-- Specular Highlight & Rim Borders -->
+    <color name="glass_specular_top">#99FFFFFF</color>
+    <color name="glass_specular_mid">#1AFFFFFF</color>
+    <color name="glass_stroke">#80FFFFFF</color>
+    <color name="glass_stroke_subtle">#2E0F172A</color>
+    <color name="glass_divider">#1F0F172A</color>
+
+    <!-- Typography (WCAG AA Contrast over Light Glass) -->
+    <color name="glass_text_primary">#0F172A</color>
+    <color name="glass_text_secondary">#475569</color>
+    <color name="glass_text_tertiary">#64748B</color>
+
+    <!-- Accent & Semantic Colors -->
+    <color name="glass_accent">#4F46E5</color>
+    <color name="glass_accent_end">#4338CA</color>
+    <color name="glass_on_accent">#FFFFFF</color>
+    <color name="glass_accent_soft">#244F46E5</color>
+    <color name="glass_danger">#DC2626</color>
+    <color name="glass_danger_soft">#1ADC2626</color>
+    <color name="glass_success">#059669</color>
+
+    <!-- High-Contrast Code Editor Surface -->
+    <color name="glass_code_surface">#F00B1120</color>
+    <color name="code_background">#0B1120</color>
+    <color name="code_line_number_bg">#111827</color>
+    <color name="code_line_number">#64748B</color>
+    <color name="code_text">#E2E8F0</color>
+    <color name="code_keyword">#F43F5E</color>
+    <color name="code_string">#10B981</color>
+    <color name="code_number">#F59E0B</color>
+    <color name="code_comment">#64748B</color>
+    <color name="code_function">#38BDF8</color>
+
+    <!-- Legacy / Material3 Mapped Tokens -->
+    <color name="md_theme_primary">@color/glass_accent</color>
+    <color name="md_theme_onPrimary">@color/glass_on_accent</color>
+    <color name="md_theme_primaryContainer">@color/glass_surface_accent</color>
+    <color name="md_theme_onPrimaryContainer">@color/glass_text_primary</color>
+    <color name="md_theme_secondary">@color/glass_text_secondary</color>
+    <color name="md_theme_onSecondary">@color/glass_on_accent</color>
+    <color name="md_theme_background_dark">@color/glass_bg_start</color>
+    <color name="md_theme_surface_dark">@color/glass_surface</color>
+    <color name="md_theme_surface_variant_dark">@color/glass_stroke_subtle</color>
+    <color name="md_theme_onSurface_dark">@color/glass_text_primary</color>
+    <color name="md_theme_onSurfaceVariant_dark">@color/glass_text_secondary</color>
+    <color name="error_red">@color/glass_danger</color>
+    <color name="success_green">@color/glass_success</color>
+</resources>

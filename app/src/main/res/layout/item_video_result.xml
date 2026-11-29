@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/card_spacing"
+    android:background="@drawable/bg_glass_card"
+    android:elevation="@dimen/glass_elevation"
+    android:orientation="vertical"
+    android:padding="@dimen/space_12">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/img_thumbnail"
+            android:layout_width="124dp"
+            android:layout_height="84dp"
+            android:background="@color/code_background"
+            android:contentDescription="@string/btn_preview"
+            android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Medium" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_12"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txt_title"
+                style="@style/TextAppearance.FrameJS.Subtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="FrameJS_1700000.mp4" />
+
+            <TextView
+                android:id="@+id/txt_specs"
+                style="@style/TextAppearance.FrameJS.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                android:text="1920x1080 | 30 FPS | 8 Mbps" />
+
+            <TextView
+                android:id="@+id/txt_size_duration"
+                style="@style/TextAppearance.FrameJS.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8"
+                android:background="@drawable/bg_glass_chip"
+                android:paddingHorizontal="@dimen/space_8"
+                android:paddingVertical="3dp"
+                android:text="5.2 MB | 5 Detik"
+                android:textColor="@color/glass_text_secondary" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Thin Glass Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/space_12"
+        android:layout_marginBottom="@dimen/space_4"
+        android:background="@color/glass_divider" />
+
+    <!-- Actions (min 48dp tap target) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_play"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/min_tap_target"
+            android:text="@string/btn_play"
+            android:textAllCaps="false"
+            android:textColor="@color/glass_accent"
+            app:icon="@drawable/ic_play"
+            app:iconPadding="6dp"
+            app:iconSize="16dp"
+            app:iconTint="@color/glass_accent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_share"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/min_tap_target"
+            android:text="@string/btn_share"
+            android:textAllCaps="false"
+            android:textColor="@color/glass_text_primary"
+            app:icon="@drawable/ic_share"
+            app:iconPadding="6dp"
+            app:iconSize="16dp"
+            app:iconTint="@color/glass_text_primary" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_delete"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/min_tap_target"
+            android:text="@string/btn_delete"
+            android:textAllCaps="false"
+            android:textColor="@color/glass_danger"
+            app:icon="@drawable/ic_delete"
+            app:iconPadding="6dp"
+            app:iconSize="16dp"
+            app:iconTint="@color/glass_danger" />
+
+    </LinearLayout>
+
+</LinearLayout>

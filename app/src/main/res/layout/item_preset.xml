@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_8"
+    android:minHeight="@dimen/min_tap_target"
+    android:background="@drawable/bg_glass_input"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/space_16"
+    android:paddingEnd="@dimen/space_4"
+    android:paddingVertical="@dimen/space_8">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txt_preset_name"
+            style="@style/TextAppearance.FrameJS.Subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Preset 1080p 60fps"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:id="@+id/txt_preset_details"
+            style="@style/TextAppearance.FrameJS.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="1920x1080, 60 FPS, 12.0 Mbps, H.264" />
+
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_delete_preset"
+        style="@style/Widget.FrameJS.GlassIconButton"
+        android:layout_width="@dimen/min_tap_target"
+        android:layout_height="@dimen/min_tap_target"
+        android:contentDescription="@string/btn_delete"
+        app:icon="@drawable/ic_delete"
+        app:iconTint="@color/glass_danger" />
+
+</LinearLayout>

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/screen_padding_horizontal"
+    android:paddingTop="@dimen/space_8"
+    android:paddingBottom="@dimen/bottom_nav_clearance">
+
+    <!-- Floating Glass Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_glass_card"
+        android:elevation="@dimen/glass_elevation"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/space_16"
+        android:paddingVertical="@dimen/space_12">
+
+        <TextView
+            style="@style/TextAppearance.FrameJS.Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/render_title" />
+
+        <TextView
+            style="@style/TextAppearance.FrameJS.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/render_subtitle" />
+
+    </LinearLayout>
+
+    <!-- Live Frame Preview Bezel -->
+    <FrameLayout
+        android:id="@+id/render_preview_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/card_spacing"
+        android:layout_weight="1"
+        android:background="@drawable/bg_glass_code"
+        android:elevation="@dimen/glass_elevation"
+        android:padding="2dp">
+
+        <ImageView
+            android:id="@+id/img_frame_preview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/btn_preview"
+            android:scaleType="fitCenter" />
+
+        <!-- Idle State -->
+        <LinearLayout
+            android:id="@+id/layout_render_idle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/space_24">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_render"
+                app:tint="@color/code_comment" />
+
+            <TextView
+                style="@style/TextAppearance.FrameJS.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:text="@string/render_idle_hint"
+                android:textColor="@color/code_comment" />
+        </LinearLayout>
+
+        <!-- Loading / Preparing State -->
+        <LinearLayout
+            android:id="@+id/layout_render_loading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/space_24"
+            android:visibility="gone">
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:indeterminate="true"
+                app:indicatorColor="@color/glass_accent"
+                app:trackColor="@color/glass_stroke_subtle" />
+
+            <TextView
+                style="@style/TextAppearance.FrameJS.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:text="@string/render_loading_hint"
+                android:textColor="@color/code_text" />
+        </LinearLayout>
+
+        <!-- Error State -->
+        <LinearLayout
+            android:id="@+id/layout_render_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/space_24"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_error_outline"
+                app:tint="@color/glass_danger" />
+
+            <TextView
+                android:id="@+id/txt_render_error_detail"
+                style="@style/TextAppearance.FrameJS.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:gravity="center"
+                android:textColor="@color/code_text" />
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- Progress & Controls Glass Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/card_spacing"
+        android:background="@drawable/bg_glass_card"
+        android:elevation="@dimen/glass_elevation"
+        android:orientation="vertical"
+        android:padding="@dimen/card_padding">
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progress_indicator"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/space_12"
+            app:indicatorColor="@color/glass_accent"
+            app:trackColor="@color/glass_stroke_subtle"
+            app:trackCornerRadius="4dp"
+            app:trackThickness="6dp" />
+
+        <TextView
+            android:id="@+id/txt_render_status"
+            style="@style/TextAppearance.FrameJS.Subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/render_status_idle" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:layout_marginBottom="@dimen/space_16"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/txt_frame_progress"
+                style="@style/TextAppearance.FrameJS.Body"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Frame 0 dari 0 (0%)" />
+
+            <TextView
+                android:id="@+id/txt_remaining_time"
+                style="@style/TextAppearance.FrameJS.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sisa waktu: --" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_cancel_render"
+            style="@style/Widget.FrameJS.GlassButton.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_cancel_render"
+            android:textColor="@color/glass_danger" />
+
+    </LinearLayout>
+
+</LinearLayout>

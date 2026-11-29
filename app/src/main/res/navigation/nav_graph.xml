@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_editor">
+
+    <fragment
+        android:id="@+id/nav_editor"
+        android:name="com.syaepuddin.framejs.ui.editor.EditorFragment"
+        android:label="@string/nav_editor" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.syaepuddin.framejs.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings" />
+
+    <fragment
+        android:id="@+id/nav_render"
+        android:name="com.syaepuddin.framejs.ui.render.RenderFragment"
+        android:label="@string/nav_render" />
+
+    <fragment
+        android:id="@+id/nav_results"
+        android:name="com.syaepuddin.framejs.ui.results.ResultsFragment"
+        android:label="@string/nav_results" />
+
+</navigation>

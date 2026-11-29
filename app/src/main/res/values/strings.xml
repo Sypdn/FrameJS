@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FrameJS</string>
+    <string name="logo_desc">Logo FrameJS</string>
+
+    <!-- Navigation -->
+    <string name="nav_editor">Editor</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="nav_render">Render</string>
+    <string name="nav_results">Hasil</string>
+
+    <!-- Editor -->
+    <string name="editor_title">FrameJS</string>
+    <string name="editor_hint">// Tulis kode JS (Canvas API) di sini…</string>
+    <string name="btn_format">Format</string>
+    <string name="btn_undo">Undo</string>
+    <string name="btn_redo">Redo</string>
+    <string name="btn_template">Template</string>
+    <string name="btn_import">Impor</string>
+    <string name="btn_preview">Pratinjau Langsung</string>
+    <string name="btn_start_render">Render Video</string>
+
+    <!-- Template Bottom Sheet -->
+    <string name="sheet_templates_title">Pilih Template</string>
+    <string name="sheet_templates_subtitle">Mulai cepat dengan contoh animasi HTML5 Canvas</string>
+    <string name="template_text_anim">Animasi Teks (Canvas)</string>
+    <string name="template_text_desc">Teks berputar dan lingkaran cahaya berdenyut</string>
+    <string name="template_bar_chart">Grafik Batang Bergerak</string>
+    <string name="template_chart_desc">Visualisasi data batang halus berbasis waktu</string>
+    <string name="template_particles">Sistem Partikel</string>
+    <string name="template_particles_desc">Jaringan node partikel dinamis interaktif</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan Video</string>
+    <string name="settings_subtitle">Resolusi, frame rate, codec, dan audio</string>
+    <string name="section_size">Ukuran &amp; Resolusi</string>
+    <string name="section_quality">Kualitas &amp; Performa</string>
+    <string name="section_audio">Audio &amp; Latar Belakang</string>
+    <string name="section_presets">Preset Pengaturan</string>
+
+    <string name="label_resolution">Resolusi Preset</string>
+    <string name="label_custom_res">Resolusi Kustom (Px)</string>
+    <string name="label_width">Lebar</string>
+    <string name="label_height">Tinggi</string>
+    <string name="label_aspect_ratio">Rasio Aspek</string>
+    <string name="label_fps">Frame Rate (FPS)</string>
+    <string name="label_duration">Durasi (Detik)</string>
+    <string name="label_bitrate">Bitrate (Mbps)</string>
+    <string name="label_bitrate_mode">Mode Bitrate</string>
+    <string name="label_codec">Codec Video</string>
+    <string name="label_bg_color">Warna Latar Belakang Canvas</string>
+    <string name="label_audio_path">File Audio Opsional</string>
+    <string name="label_auto_bitrate">Bitrate Otomatis</string>
+    <string name="label_no_audio">Audio: Tidak ada</string>
+    <string name="btn_select_audio">Pilih Audio</string>
+    <string name="btn_clear_audio">Hapus Audio</string>
+
+    <string name="est_file_size">Estimasi Ukuran File: %s MB</string>
+    <string name="est_render_time">Estimasi Waktu Render: ~%s detik</string>
+    <string name="btn_save_preset">Simpan</string>
+    <string name="preset_name_hint">Nama Preset</string>
+
+    <!-- Render -->
+    <string name="render_title">Progres Rendering</string>
+    <string name="render_subtitle">Encoding MP4 deterministik</string>
+    <string name="render_idle_hint">Belum ada proses rendering aktif</string>
+    <string name="render_loading_hint">Menyiapkan WebView &amp; MediaCodec…</string>
+    <string name="render_status_idle">Siap melakukan rendering.</string>
+    <string name="render_status_running">Sedang merender frame…</string>
+    <string name="render_status_completed">Rendering selesai!</string>
+    <string name="render_status_error">Render gagal: %s</string>
+    <string name="render_frame_progress">Frame %1$d dari %2$d (%3$d%%)</string>
+    <string name="render_time_remaining">Sisa waktu: %s</string>
+    <string name="btn_cancel_render">Batal Render</string>
+
+    <!-- Results -->
+    <string name="results_title">Hasil Video Render</string>
+    <string name="results_subtitle">Tersimpan di Movies/JS2Video</string>
+    <string name="results_empty_title">Belum Ada Video</string>
+    <string name="results_empty_desc">Tulis kode JS di tab Editor lalu render untuk melihat hasil video Anda di sini.</string>
+    <string name="btn_create_video">Buat Video Baru</string>
+    <string name="btn_play">Putar</string>
+    <string name="btn_share">Bagikan</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="dialog_delete_title">Hapus Video?</string>
+    <string name="dialog_delete_message">Video ini akan dihapus permanen dari daftar dan penyimpanan perangkat.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Rendering FrameJS</string>
+    <string name="notif_channel_desc">Notifikasi progres rendering video FrameJS</string>
+    <string name="notif_title_rendering">Merender Video FrameJS…</string>
+    <string name="notif_content_progress">Frame %1$d/%2$d (%3$d%%)</string>
+
+    <!-- Errors & Messages -->
+    <string name="err_invalid_resolution">Resolusi harus kelipatan 2 dan positif.</string>
+    <string name="err_invalid_fps">FPS harus bernilai antara 1 hingga 120.</string>
+    <string name="err_unsupported_codec">Codec yang dipilih tidak didukung oleh perangkat ini.</string>
+    <string name="msg_preset_saved">Preset berhasil disimpan.</string>
+    <string name="msg_render_cancelled">Rendering dibatalkan.</string>
+</resources>

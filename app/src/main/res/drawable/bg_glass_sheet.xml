@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/glass_surface_strong" />
+            <corners
+                android:topLeftRadius="@dimen/glass_radius_sheet"
+                android:topRightRadius="@dimen/glass_radius_sheet"
+                android:bottomLeftRadius="@dimen/glass_radius_sheet"
+                android:bottomRightRadius="@dimen/glass_radius_sheet" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/glass_stroke" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="@color/glass_specular_top"
+                android:centerColor="@color/glass_specular_mid"
+                android:centerY="0.16"
+                android:endColor="@android:color/transparent"
+                android:type="linear" />
+            <corners android:radius="@dimen/glass_radius_sheet" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base smooth gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="@color/glass_bg_start"
+                android:centerColor="@color/glass_bg_center"
+                android:endColor="@color/glass_bg_end"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Soft top-left ambient light glow for glass refraction -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.2"
+                android:centerY="0.15"
+                android:gradientRadius="420dp"
+                android:startColor="@color/glass_mesh_glow"
+                android:endColor="@android:color/transparent"
+                android:type="radial" />
+        </shape>
+    </item>
+    <!-- Soft bottom-right ambient glow -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.85"
+                android:centerY="0.82"
+                android:gradientRadius="380dp"
+                android:startColor="@color/glass_mesh_glow_secondary"
+                android:endColor="@android:color/transparent"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>
